@@ -33,4 +33,4 @@ j!help
 
 <!-- ## Imagens -->
 
-[Voltar para a Home](Home.md)
+[Voltar para a Home](Home)
