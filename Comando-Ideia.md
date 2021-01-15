@@ -34,6 +34,6 @@ j!ideia {sua ideia para o servidor}
 
 <!-- ## Imagens -->
 
-[Voltar para a Home](./Home.md)
+[Voltar para a Home](Home.md)
 
 [canal de sugestões para o bot]: https://discord.gg/vRgvztNR4V

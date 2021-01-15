@@ -12,6 +12,6 @@
 
 ## Comandos
 
-- [j!help](./Comando-Help.md)
-- [j!ping](./Comando-Ping.md)
-- [j!ideia](./Comando-Ideia.md)
+- [j!help](Comando-Help.md)
+- [j!ping](Comando-Ping.md)
+- [j!ideia](Comando-Ideia.md)
