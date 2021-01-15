@@ -8,9 +8,10 @@
   	<a href="https://github.com/pedrinholemes/john-bot"><img alt="GitHub license" src="https://img.shields.io/github/license/pedrinholemes/john-bot?style=flat-square"></a>&nbsp;
   	<a href="#suporte"><img alt="Support Server" src="https://img.shields.io/badge/dynamic/json?label=Support&query=$.name&url=https%3A%2F%2Fdiscord.com%2Fapi%2Fguilds%2F793638053729533972%2Fwidget.json&style=flat-square&logo=discord&logoColor=white"></a>
   </div>
-
-## [Seja bem-vindo a john-bot wiki!](./pt-br/Home.md)
-
-## [Welcome to the john-bot wiki!](#en)
-
 </div>
+
+## Comandos
+
+- [j!help](./Comando-Help.md)
+- [j!ping](./Comando-Ping.md)
+- [j!ideia](./Comando-Ideia.md)
