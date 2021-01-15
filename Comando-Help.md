@@ -1,5 +1,3 @@
-# Comando Help
-
 ## Oque ele faz?
 
 O comando help, mostra todos os comandos cadastrados e habilitados para o usuário e ao canal em que o comando foi invocado.

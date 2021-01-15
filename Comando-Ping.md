@@ -1,5 +1,3 @@
-# Comando Ping
-
 ## Oque ele faz?
 
 O comando ping, mostra o ping do servidor do Discord até o bot, ou seja, o ping da `api`.

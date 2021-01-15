@@ -1,5 +1,3 @@
-# Comando Ideia
-
 ## Oque ele faz?
 
 O comando ideia, manda a sua ideia para o primeiro canal que contenha no nome `sugestao` ou `sugestoes` ou `sugestão` ou `sugestões` ou `ideias` ou `suggest` ou `suggests`, ou se for enviado pelo canal privado, uma sugestão ao [canal de sugestões para o bot].
